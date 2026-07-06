@@ -1,0 +1,2 @@
+Date: June 30, 2026 - 01:15 PM
+Extremely frustrated right now. The Antigravity 2.0 framework is throwing a bizarre async error every time the MCP server tries to parse complex emotional strings. I feel stuck and my motivation is tanking.

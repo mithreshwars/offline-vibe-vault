@@ -1,0 +1,14 @@
+skills:
+  process_journal:
+    description: >
+      Connects to the local File MCP server to read a specified journal entry, then processes
+      it into a structured format containing Mood, Tasks, and Key Entities.
+    agent: ingestor_agent
+    tools:
+      - read_journal_entry
+
+  provide_support:
+    description: >
+      Reads the shared ADK State and provides a supportive, context-aware response 
+      to the user based on their current mood and worries.
+    agent: concierge_agent
